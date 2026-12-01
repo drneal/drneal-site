@@ -22,7 +22,7 @@ The whole essay as a printable document — the two versions of one night shift,
 <div style="background: linear-gradient(135deg, #0D1B2A 0%, #14384f 100%); color: white; padding: 1.4em 1.8em; border-radius: 8px; margin: 1.5em 0;">
   <strong style="font-size: 1.08em;">📄 Aggarwal N. <em>The First Pair of Eyes: What I Hope the Clinical AI Institute Becomes.</em> 2026.</strong>
   <br><br>
-  <a href="/static/The-First-Pair-of-Eyes.pdf" style="background: white; color: #0D1B2A; padding: 0.5em 1.2em; border-radius: 4px; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 0.3em;">⬇ Download PDF (PDFSIZE, PDFPAGES pages)</a>
+  <a href="/static/The-First-Pair-of-Eyes.pdf" style="background: white; color: #0D1B2A; padding: 0.5em 1.2em; border-radius: 4px; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 0.3em;">⬇ Download PDF (242 KB, 17 pages)</a>
 </div>
 
 ---
