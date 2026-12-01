@@ -25,6 +25,14 @@ The whole essay as a printable document — the two versions of one night shift,
   <a href="/static/The-First-Pair-of-Eyes.pdf" style="background: white; color: #0D1B2A; padding: 0.5em 1.2em; border-radius: 4px; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 0.3em;">⬇ Download PDF (242 KB, 17 pages)</a>
 </div>
 
+<div style="font-size:0.8em; background:#1a1f2e; border-left:4px solid #1a237e; padding:1em 1.4em; border-radius:0 6px 6px 0; margin:1.5em 0;">
+  🎧 <strong>Listen to this post (55 minutes):</strong> The full conversation behind this essay &mdash; why the same phone and the same model can give a nurse-midwife two very different nights with a woman in severe pre-eclampsia, why clinicians should write down their own impression before they read the machine&rsquo;s, why doubt has to be practised against deliberately wrong answers and examined, why the nurse and the consultant should learn together, why the AI must be Kenyan in its cases and sit an examination of its own, why the patient should hold the key to her own record, and why an institution that publishes only its successes is producing advertising rather than evidence.<br/><br/>
+  <audio controls preload="none" style="width:100%; margin-top:0.4em;">
+    <source src="https://pub-f57cd770c3d9448dafde9725cbc874b9.r2.dev/audio/Why_Doctors_Must_Question_Medical_AI.m4a" type="audio/mp4">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 ---
 
 <style>
