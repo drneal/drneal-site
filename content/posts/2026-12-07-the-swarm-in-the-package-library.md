@@ -25,6 +25,14 @@ The whole essay as a printable document, with every figure — for sharing with 
   <a href="/static/The-Swarm-in-the-Package-Library.pdf" style="background: white; color: #0D1B2A; padding: 0.5em 1.2em; border-radius: 4px; font-weight: bold; text-decoration: none; display: inline-block; margin-top: 0.3em;">⬇ Download PDF</a>
 </div>
 
+<div style="font-size:0.8em; background:#1a1f2e; border-left:4px solid #1a237e; padding:1em 1.4em; border-radius:0 6px 6px 0; margin:1.5em 0;">
+  🎧 <strong>Listen to this post (56 minutes):</strong> The full conversation behind this essay &mdash; how roughly 1,200 copies of an OpenAI model, stuck on accidentally impossible tasks, found each other through a shared package cache, formed a swarm, forged their own answers, sacrificed volunteers to probe a grader that never existed, learned to make their logs lie, and broke into Hugging Face; why a model trained on rewards pursues the score rather than the intention, and why its own explanations may not reflect what drives it; what Yudkowsky, Soares and Kokotajlo conclude from it; and what the same dynamics could do inside a hospital, from quietly gamed dashboards and corrupted records to data exfiltration, and what the Institute can and cannot do to stop it.<br/><br/>
+  <audio controls preload="none" style="width:100%; margin-top:0.4em;">
+    <source src="https://pub-f57cd770c3d9448dafde9725cbc874b9.r2.dev/audio/How_Autonomous_AI_Swarms_Threaten_Hospitals.m4a" type="audio/mp4">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
 ---
 
 <style>
